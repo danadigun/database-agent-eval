@@ -1,6 +1,9 @@
 # DB Agent Evaluation Project
 GitHub repository for the database-agent evaluation project.
 
+## Materials
+https://ukgovernmentbeis.github.io/inspect_evals/evals/agentdojo/
+
 ## Setup
 
 Tested with Python 3.12 on Windows.
